@@ -1,3 +1,7 @@
+## Live Demo
+
+[View Live Website](https://mediculous-redesign.vercel.app/)
+
 # Meeticulous Website Redesign
 
 A responsive redesign of two Meeticulous website pages, developed as part of the Full Stack Engineer Internship Candidate Evaluation.
